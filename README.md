@@ -48,7 +48,7 @@ Category · Gender · Location · Date Range · Season · Color
 
 - **Microsoft Power BI** — dashboard development, DAX measures, interactive filtering
 - **Microsoft Excel** — data cleaning and preparation
-- **Analytics Techniques** — data cleaning, exploratory data analysis (EDA), KPI tracking, customer segmentation, geographic analysis
+- **Analytics Techniques** — data cleaning, KPI tracking, customer segmentation, geographic analysis
 
 ## 📁 Repository Contents
 
